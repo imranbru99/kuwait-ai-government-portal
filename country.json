@@ -1,0 +1,565 @@
+{
+  "name": "Kuwait",
+  "slug": "kuwait",
+  "iso2": "KW",
+  "accent": "#007A3D",
+  "capital": "Kuwait City",
+  "officialName": "State of Kuwait",
+  "tagline": "Kuwait City cabinet desks for health, civil ID, and the oil ministry",
+  "population": "≈4.9 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "Arabic"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "Public hospital and health-insurance steps written for the Ministry of Health",
+    "Civil ID questions pointed at the Ministry of Interior",
+    "Governorate and block routing for Kuwait City, Hawalli, and Ahmadi"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "higher-education",
+    "interior",
+    "finance",
+    "social-affairs"
+  ],
+  "nationalFocus": "Sending civil ID, public-hospital, and scholarship files to the Kuwaiti ministry that issues them.",
+  "geo": {
+    "levels": [
+      "Governorate",
+      "Area",
+      "Block"
+    ],
+    "regions": [
+      {
+        "name": "Al Asimah",
+        "districts": [
+          {
+            "name": "Sharq",
+            "areas": [
+              "Sharq",
+              "Dasman",
+              "Mirqab"
+            ]
+          },
+          {
+            "name": "Qibla",
+            "areas": [
+              "Qibla",
+              "Mubarekiya",
+              "Salhiya"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hawalli",
+        "districts": [
+          {
+            "name": "Hawalli",
+            "areas": [
+              "Hawalli",
+              "Salmiya",
+              "Rumaithiya"
+            ]
+          },
+          {
+            "name": "Salmiya",
+            "areas": [
+              "Salmiya",
+              "Shaab",
+              "Bayan"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ahmadi",
+        "districts": [
+          {
+            "name": "Ahmadi",
+            "areas": [
+              "Ahmadi",
+              "Fahaheel",
+              "Mangaf"
+            ]
+          },
+          {
+            "name": "Fahaheel",
+            "areas": [
+              "Fahaheel",
+              "Mahboula",
+              "Abu Halifa"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Farwaniya",
+        "districts": [
+          {
+            "name": "Farwaniya",
+            "areas": [
+              "Farwaniya",
+              "Jleeb Al-Shuyoukh",
+              "Khaitan"
+            ]
+          },
+          {
+            "name": "Khaitan",
+            "areas": [
+              "Khaitan",
+              "Abraq Khaitan",
+              "Andalous"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Jahra",
+        "districts": [
+          {
+            "name": "Jahra",
+            "areas": [
+              "Jahra",
+              "Sulaibiya",
+              "Qasr"
+            ]
+          },
+          {
+            "name": "Sulaibiya",
+            "areas": [
+              "Sulaibiya",
+              "Taima",
+              "Naeem"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mubarak Al-Kabeer",
+        "districts": [
+          {
+            "name": "Sabah Al-Salem",
+            "areas": [
+              "Sabah Al-Salem",
+              "Qurain",
+              "Messila"
+            ]
+          },
+          {
+            "name": "Adan",
+            "areas": [
+              "Adan",
+              "Qusour",
+              "Fintas edge"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Hereditary emirate with an appointed prime minister and a cabinet. The Emir appoints the Prime Minister, who forms the Council of Ministers.",
+  "executive": "Emir Mishal Al-Ahmad Al-Jaber Al-Sabah is head of state. Prime Minister Ahmad Al-Abdullah Al-Sabah leads the Council of Ministers. Verified 2 December 2026.",
+  "repoDescription": "Kuwait citizen desk for Prime Minister Ahmad Al-Abdullah Al-Sabah's cabinet, the Ministry of Health, and the Ministry of Interior civil ID.",
+  "sources": [
+    "https://www.e.gov.kw/",
+    "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Kuwait"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "Stethoscope",
+      "description": "The Ministry of Health runs public hospitals and the health-insurance arrangements for citizens and eligible residents.",
+      "services": [
+        {
+          "name": "Public hospital file",
+          "description": "A patient opens a file at a ministry hospital Residents of Kuwait file this with Ministry of Health."
+        },
+        {
+          "name": "Health insurance for citizens",
+          "description": "A citizen checks the health-insurance entitlement tied to the civil ID Residents of Kuwait file this with Ministry of Health."
+        },
+        {
+          "name": "Primary health centre visit",
+          "description": "A resident books a visit at the area primary health centre Residents of Kuwait file this with Ministry of Health."
+        }
+      ],
+      "commonIssues": [
+        "In Kuwait, which counter accepts Public hospital file when the applicant lives outside the main city",
+        "A Health insurance for citizens file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Primary health centre visit after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Public hospital file packet, matching the civil identity record.",
+        "Scan Health insurance for citizens supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Public hospital file",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A patient opens a file at a ministry hospital Residents of Kuwait file this with Ministry of Health."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Public hospital file form must match the identity document Kuwait already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Public hospital file at Ministry of Health and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "The Ministry of Education runs government schools and the general education examinations.",
+      "services": [
+        {
+          "name": "Government school registration",
+          "description": "Parents register a pupil in a government school Residents of Kuwait file this with Ministry of Education."
+        },
+        {
+          "name": "Grade certificate",
+          "description": "A pupil requests a grade certificate Residents of Kuwait file this with Ministry of Education."
+        },
+        {
+          "name": "School transfer inside the governorate",
+          "description": "A family asks to move a pupil between government schools Residents of Kuwait file this with Ministry of Education."
+        }
+      ],
+      "commonIssues": [
+        "In Kuwait, which counter accepts Government school registration when the applicant lives outside the main city",
+        "A Grade certificate file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on School transfer inside the governorate after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Government school registration packet, matching the civil identity record.",
+        "Scan Grade certificate supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Government school registration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents register a pupil in a government school Residents of Kuwait file this with Ministry of Education."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Government school registration form must match the identity document Kuwait already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Government school registration at Ministry of Education and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "higher-education",
+      "name": "Ministry of Higher Education",
+      "icon": "University",
+      "description": "Higher Education handles scholarships and the policy frame for public higher education.",
+      "services": [
+        {
+          "name": "Kuwait scholarship file",
+          "description": "A student opens a scholarship file with the Ministry of Higher Education Residents of Kuwait file this with Ministry of Higher Education."
+        },
+        {
+          "name": "Scholarship status",
+          "description": "An awardee checks the status of a scholarship file Residents of Kuwait file this with Ministry of Higher Education."
+        },
+        {
+          "name": "Degree attestation pointer",
+          "description": "A graduate is pointed to the attestation step for a degree Residents of Kuwait file this with Ministry of Higher Education."
+        }
+      ],
+      "commonIssues": [
+        "In Kuwait, which counter accepts Kuwait scholarship file when the applicant lives outside the main city",
+        "A Scholarship status file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Degree attestation pointer after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Kuwait scholarship file packet, matching the civil identity record.",
+        "Scan Scholarship status supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Kuwait scholarship file",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A student opens a scholarship file with the Ministry of Higher Education Residents of Kuwait file this with Ministry of Higher Education."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Kuwait scholarship file form must match the identity document Kuwait already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Kuwait scholarship file at Ministry of Higher Education and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of Interior",
+      "icon": "Shield",
+      "description": "The Ministry of Interior issues the civil ID and the passport and supervises residency.",
+      "services": [
+        {
+          "name": "Civil ID issue",
+          "description": "Residents apply for or renew the civil ID Residents of Kuwait file this with Ministry of Interior."
+        },
+        {
+          "name": "Kuwaiti passport",
+          "description": "Citizens apply for a passport Residents of Kuwait file this with Ministry of Interior."
+        },
+        {
+          "name": "Residency article query",
+          "description": "A sponsor asks which residency article applies to a worker Residents of Kuwait file this with Ministry of Interior."
+        }
+      ],
+      "commonIssues": [
+        "In Kuwait, which counter accepts Civil ID issue when the applicant lives outside the main city",
+        "A Kuwaiti passport file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Residency article query after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Civil ID issue packet, matching the civil identity record.",
+        "Scan Kuwaiti passport supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Civil ID issue",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Residents apply for or renew the civil ID Residents of Kuwait file this with Ministry of Interior."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Civil ID issue form must match the identity document Kuwait already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Civil ID issue at Ministry of Interior and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "The Ministry of Finance prepares the budget and, with the tax authority, handles business tax filings.",
+      "services": [
+        {
+          "name": "Corporate tax file",
+          "description": "A company opens the tax file the finance authorities require Residents of Kuwait file this with Ministry of Finance."
+        },
+        {
+          "name": "Zakat or tax contribution query",
+          "description": "A firm asks which contribution applies to its activity Residents of Kuwait file this with Ministry of Finance."
+        },
+        {
+          "name": "Budget circular for a ministry",
+          "description": "A government body reads the budget circular before spending Residents of Kuwait file this with Ministry of Finance."
+        }
+      ],
+      "commonIssues": [
+        "In Kuwait, which counter accepts Corporate tax file when the applicant lives outside the main city",
+        "A Zakat or tax contribution query file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Budget circular for a ministry after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Corporate tax file packet, matching the civil identity record.",
+        "Scan Zakat or tax contribution query supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Corporate tax file",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A company opens the tax file the finance authorities require Residents of Kuwait file this with Ministry of Finance."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Corporate tax file form must match the identity document Kuwait already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Corporate tax file at Ministry of Finance and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "social-affairs",
+      "name": "Ministry of Social Affairs",
+      "icon": "HandHeart",
+      "description": "Social Affairs runs assistance for eligible citizens and licenses cooperatives and charities.",
+      "services": [
+        {
+          "name": "Social assistance application",
+          "description": "An eligible household applies for social assistance Residents of Kuwait file this with Ministry of Social Affairs."
+        },
+        {
+          "name": "Cooperative society query",
+          "description": "A member asks which desk supervises a cooperative society Residents of Kuwait file this with Ministry of Social Affairs."
+        },
+        {
+          "name": "Disability allowance",
+          "description": "A family applies for a disability-related allowance Residents of Kuwait file this with Ministry of Social Affairs."
+        }
+      ],
+      "commonIssues": [
+        "In Kuwait, which counter accepts Social assistance application when the applicant lives outside the main city",
+        "A Cooperative society query file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Disability allowance after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Social assistance application packet, matching the civil identity record.",
+        "Scan Cooperative society query supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Social assistance application",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "An eligible household applies for social assistance Residents of Kuwait file this with Ministry of Social Affairs."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Social assistance application form must match the identity document Kuwait already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Social assistance application at Ministry of Social Affairs and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "oil",
+      "name": "Ministry of Oil",
+      "icon": "Factory",
+      "description": "The Ministry of Oil supervises the hydrocarbon sector and the Kuwait Petroleum Corporation group.",
+      "services": [
+        {
+          "name": "KPC supplier registration pointer",
+          "description": "A vendor is pointed to the KPC registration channel Residents of Kuwait file this with Ministry of Oil."
+        },
+        {
+          "name": "Fuel product notice",
+          "description": "A distributor checks an official product notice Residents of Kuwait file this with Ministry of Oil."
+        },
+        {
+          "name": "Local content query",
+          "description": "A contractor asks which local-content rule the oil ministry is applying Residents of Kuwait file this with Ministry of Oil."
+        }
+      ],
+      "commonIssues": [
+        "In Kuwait, which counter accepts KPC supplier registration pointer when the applicant lives outside the main city",
+        "A Fuel product notice file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Local content query after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the KPC supplier registration pointer packet, matching the civil identity record.",
+        "Scan Fuel product notice supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "KPC supplier registration pointer",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A vendor is pointed to the KPC registration channel Residents of Kuwait file this with Ministry of Oil."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the KPC supplier registration pointer form must match the identity document Kuwait already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge KPC supplier registration pointer at Ministry of Oil and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "electricity-water",
+      "name": "Ministry of Electricity, Water and Renewable Energy",
+      "icon": "Zap",
+      "description": "This ministry sets policy for power and water, delivered through the ministry networks.",
+      "services": [
+        {
+          "name": "New power and water connection",
+          "description": "An owner applies for a connection to a new building Residents of Kuwait file this with Ministry of Electricity, Water and Renewable Energy."
+        },
+        {
+          "name": "Consumption bill dispute",
+          "description": "A subscriber disputes a consumption bill Residents of Kuwait file this with Ministry of Electricity, Water and Renewable Energy."
+        },
+        {
+          "name": "Renewable connection query",
+          "description": "A building asks the rule for a rooftop renewable connection Residents of Kuwait file this with Ministry of Electricity, Water and Renewable Energy."
+        }
+      ],
+      "commonIssues": [
+        "In Kuwait, which counter accepts New power and water connection when the applicant lives outside the main city",
+        "A Consumption bill dispute file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Renewable connection query after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the New power and water connection packet, matching the civil identity record.",
+        "Scan Consumption bill dispute supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "New power and water connection",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "An owner applies for a connection to a new building Residents of Kuwait file this with Ministry of Electricity, Water and Renewable Energy."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the New power and water connection form must match the identity document Kuwait already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge New power and water connection at Ministry of Electricity, Water and Renewable Energy and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
